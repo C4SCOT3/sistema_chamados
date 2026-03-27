@@ -1,0 +1,41 @@
+POST http://localhost:3000/usuarios
+Content-Type: application/json
+
+{
+  "nome": "Joao Suporte",
+  "email": "joao@empresa.com",
+  "senha": "123"
+}
+
+###
+
+POST http://localhost:3000/chamados
+Content-Type: application/json
+
+{
+  "titulo": "Erro na Impressora",
+  "descricao": "A impressora do RH nao liga",
+  "responsavel_id": 1
+}
+
+###
+
+GET http://localhost:3000/chamados/1
+
+###
+
+GET http://localhost:3000/chamados/responsavel/1
+
+###
+
+PUT http://localhost:3000/chamados/1
+Content-Type: application/json
+
+{
+  "titulo": "Erro na Impressora (Urgente)",
+  "descricao": "Verificado cabo de energia, ainda nao liga"
+}
+
+###
+
+DELETE http://localhost:3000/chamados/1
